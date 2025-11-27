@@ -10,7 +10,7 @@ psycopg2-binary==2.9.9
 redis==5.0.1
 
 # Spotify API
-spotipy==2.23.0
+spotipy==2.25.1
 
 # 数据处理
 pandas==2.1.3
